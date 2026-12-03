@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Conheça os tratamentos do Duo Studio: maquiagem, estética facial, massagens relaxantes e combos especiais."
+    />
+    <title>Tratamentos — Duo Studio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe"
+      crossorigin="anonymous"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link href="estilo2.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar lg:navbar-expand navbar-site">
+      <div class="container">
+        <a class="navbar-brand" href="menu.html">Duo Studio</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="drawer"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Abrir menu"
+        >
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+        <dialog
+          class="drawer drawer-end"
+          tabindex="-1"
+          id="navbarNav"
+          aria-labelledby="navbarNavLabel"
+        >
+          <div class="drawer-header">
+            <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="drawer"
+              aria-label="Fechar menu"
+            ></button>
+          </div>
+          <div class="drawer-body">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="menu.html">Início</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="tratamento.html"
+                  >Tratamentos</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="sobre-nos.html">Sobre nós</a>
+              </li>
+            </ul>
+            <a href="agendamento.html" class="btn-agendar btn-agendar-mobile"
+              >Agende seu momento</a
+            >
+          </div>
+        </dialog>
+        <a href="agendamento.html" class="btn-agendar btn-agendar-pc"
+          >Agende seu momento</a
+        >
+      </div>
+    </nav>
+
+    <main>
+      <!-- Cabeçalho da página -->
+      <header class="cabecalho-pagina">
+        <div class="container">
+          <p class="etiqueta">NOSSOS SERVIÇOS</p>
+          <h1>Tratamentos pensados para o seu momento</h1>
+          <p class="cabecalho-descricao">
+            Cada atendimento é adaptado às necessidades da sua pele, do seu
+            corpo e da sua ocasião — sempre com calma, técnica e produtos
+            selecionados.
+          </p>
+
+          <!-- Atalhos rápidos por categoria -->
+          <nav class="filtros-categoria" aria-label="Categorias de tratamentos">
+            <a href="#maquiagem" class="chip-categoria">Maquiagem</a>
+            <a href="#estetica" class="chip-categoria">Estética Facial</a>
+            <a href="#massagens" class="chip-categoria">Massagens &amp; Bem-estar</a>
+            <a href="#combos" class="chip-categoria">Combos Duo</a>
+          </nav>
+        </div>
+      </header>
+
+      <!-- Categoria 1: Maquiagem -->
+      <section id="maquiagem" class="container secao-categoria">
+        <div class="categoria-topo">
+          <div>
+            <p class="etiqueta">REALCE NATURAL</p>
+            <h2>Maquiagem</h2>
+          </div>
+          <p class="categoria-resumo">
+            Pele iluminada, acabamento leve e longa duração para você se sentir
+            confiante em qualquer evento.
+          </p>
+        </div>
+
+        <div class="grade-tratamentos">
+          <article class="card-servico">
+            <div class="servico-topo">
+              <span class="servico-tag">Ocasiões</span>
+              <span class="servico-duracao">~ 1h15</span>
+            </div>
+            <h3>Maquiagem Social</h3>
+            <p>
+              Ideal para formaturas, festas e jantares. Preparação de pele
+              personalizada com foco em viço e durabilidade.
+            </p>
+            <ul class="servico-lista">
+              <li>Hidratação pré-make</li>
+              <li>Cílios postiços inclusos</li>
+            </ul>
+            <a href="agendamento.html" class="servico-link">Agendar horário →</a>
+          </article>
+
+          <article class="card-servico">
+            <div class="servico-topo">
+              <span class="servico-tag">Especial</span>
+              <span class="servico-duracao">~ 2h</span>
+            </div>
+            <h3>Noivas &amp; Madrinhas</h3>
+            <p>
+              Atendimento exclusivo com técnicas resistentes a lágrimas e fotos
+              em alta definição, respeitando seu estilo pessoal.
+            </p>
+            <ul class="servico-lista">
+              <li>Consultoria de referências</li>
+              <li>Produtos à prova d'água</li>
+            </ul>
+            <a href="agendamento.html" class="servico-link">Agendar horário →</a>
+          </article>
+
+          <article class="card-servico">
+            <div class="servico-topo">
+              <span class="servico-tag">Prática</span>
+              <span class="servico-duracao">~ 1h30</span>
+            </div>
+            <h3>Automaquiagem Individual</h3>
+            <p>
+              Aula prática feita para a sua rotina: aprenda a aproveitar melhor
+              os produtos que você já tem e escolher novos aliados.
+            </p>
+            <ul class="servico-lista">
+              <li>Análise de nécessaire</li>
+              <li>Guia passo a passo</li>
+            </ul>
+            <a href="agendamento.html" class="servico-link">Agendar horário →</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Categoria 2: Estética Facial -->
+      <section id="estetica" class="secao-alternada">
+        <div class="container secao-categoria">
+          <div class="categoria-topo">
+            <div>
+              <p class="etiqueta">CUIDADOS COM A PELE</p>
+              <h2>Estética Facial</h2>
+            </div>
+            <p class="categoria-resumo">
+              Protocolos suaves e eficazes para limpar, hidratar e devolver a
+              luminosidade natural do rosto.
+            </p>
+          </div>
+
+          <div class="grade-tratamentos">
+            <article class="card-servico card-claro">
+              <div class="servico-topo">
+                <span class="servico-tag">Renovação</span>
+                <span class="servico-duracao">~ 1h30</span>
+              </div>
+              <h3>Limpeza de Pele Profunda</h3>
+              <p>
+                Higienização completa com emoliência suave, extração cuidadosa,
+                alta frequência e máscara calmante finalizadora.
+              </p>
+              <ul class="servico-lista">
+                <li>Desobstrução dos poros</li>
+                <li>Máscara calmante personalizada</li>
+              </ul>
+              <a href="agendamento.html" class="servico-link">Agendar horário →</a>
+            </article>
+
+            <article class="card-servico card-claro">
+              <div class="servico-topo">
+                <span class="servico-tag">Hidratação</span>
+                <span class="servico-duracao">~ 1h</span>
+              </div>
+              <h3>Revitalização &amp; Glow Facial</h3>
+              <p>
+                Boost de hidratação com ativos antioxidantes e drenagem facial
+                para pele descansada e luminosa imediatamente.
+              </p>
+              <ul class="servico-lista">
+                <li>Efeito viço imediato</li>
+                <li>Ideal antes de eventos</li>
+              </ul>
+              <a href="agendamento.html" class="servico-link">Agendar horário →</a>
+            </article>
+
+            <article class="card-servico card-claro">
+              <div class="servico-topo">
+                <span class="servico-tag">Olhar</span>
+                <span class="servico-duracao">~ 50min</span>
+              </div>
+              <h3>Design de Sobrancelhas</h3>
+              <p>
+                Mapeamento geométrico personalizado para valorizar a simetria do
+                seu rosto, com opção de coloração suave ou hidratação.
+              </p>
+              <ul class="servico-lista">
+                <li>Respeito ao formato natural</li>
+                <li>Finalização nutritiva</li>
+              </ul>
+              <a href="agendamento.html" class="servico-link">Agendar horário →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categoria 3: Massagens & Bem-estar -->
+      <section id="massagens" class="container secao-categoria">
+        <div class="categoria-topo">
+          <div>
+            <p class="etiqueta">PAUSA E RELAXAMENTO</p>
+            <h2>Massagens &amp; Bem-estar</h2>
+          </div>
+          <p class="categoria-resumo">
+            Um respiro na sua rotina em ambiente climatizado, silencioso e
+            perfumado com óleos essenciais.
+          </p>
+        </div>
+
+        <div class="grade-tratamentos">
+          <article class="card-servico">
+            <div class="servico-topo">
+              <span class="servico-tag">Relaxamento</span>
+              <span class="servico-duracao">~ 1h</span>
+            </div>
+            <h3>Massagem Relaxante Aromática</h3>
+            <p>
+              Manobras lentas e contínuas associadas à aromaterapia para reduzir
+              o estresse, acalmar a mente e soltar tensões.
+            </p>
+            <ul class="servico-lista">
+              <li>Óleos vegetais e essenciais</li>
+              <li>Pressão ajustada ao seu gosto</li>
+            </ul>
+            <a href="agendamento.html" class="servico-link">Agendar horário →</a>
+          </article>
+
+          <article class="card-servico">
+            <div class="servico-topo">
+              <span class="servico-tag">Leveza</span>
+              <span class="servico-duracao">~ 1h</span>
+            </div>
+            <h3>Drenagem Linfática</h3>
+            <p>
+              Técnica delicada e rítmica que estimula a circulação, ajuda a
+              reduzir a retenção de líquidos e traz sensação imediata de leveza.
+            </p>
+            <ul class="servico-lista">
+              <li>Toque suave sem desconforto</li>
+              <li>Auxilia contra o inchaço</li>
+            </ul>
+            <a href="agendamento.html" class="servico-link">Agendar horário →</a>
+          </article>
+
+          <article class="card-servico">
+            <div class="servico-topo">
+              <span class="servico-tag">Terapêutica</span>
+              <span class="servico-duracao">~ 1h15</span>
+            </div>
+            <h3>Massagem com Pedras Quentes</h3>
+            <p>
+              O calor terapêutico das pedras vulcânicas penetra na musculatura
+              tensa, promovendo relaxamento profundo dos ombros e costas.
+            </p>
+            <ul class="servico-lista">
+              <li>Alívio de tensões musculares</li>
+              <li>Equilíbrio térmico aconchegante</li>
+            </ul>
+            <a href="agendamento.html" class="servico-link">Agendar horário →</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Seção de Combos Especiais -->
+      <section id="combos" class="secao-combos">
+        <div class="container">
+          <div class="categoria-topo">
+            <div>
+              <p class="etiqueta etiqueta-clara">EXPERIÊNCIAS COMPLETAS</p>
+              <h2 class="titulo-claro">Combos Duo Studio</h2>
+            </div>
+            <p class="resumo-claro">
+              Combine estética, relaxamento e beleza em um único dia de cuidado.
+            </p>
+          </div>
+
+          <div class="grade-combos">
+            <article class="card-combo combo-nude">
+              <h3>Momento Pausa &amp; Pele</h3>
+              <p>
+                Revitalização Facial Glow + Massagem Relaxante Aromática para
+                renovar corpo e rosto em uma tarde tranquila.
+              </p>
+              <div class="combo-rodape">
+                <span>Duração: ~ 2h</span>
+                <a href="agendamento.html" class="btn-agendar">Reservar combo</a>
+              </div>
+            </article>
+
+            <article class="card-combo combo-rosa">
+              <h3>Pronta para Brilhar</h3>
+              <p>
+                Design de Sobrancelhas + Hidratação Facial Pré-Evento +
+                Maquiagem Social completa para chegar impecável.
+              </p>
+              <div class="combo-rodape">
+                <span>Duração: ~ 2h30</span>
+                <a href="agendamento.html" class="btn-agendar">Reservar combo</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Perguntas Frequentes -->
+      <section class="container secao-duvidas">
+        <div class="duvidas-cabecalho">
+          <p class="etiqueta">INFORMAÇÕES ÚTEIS</p>
+          <h2>Dúvidas antes do seu atendimento</h2>
+        </div>
+
+        <div class="lista-duvidas">
+          <details class="item-duvida" open>
+            <summary>Preciso levar algum produto para a maquiagem?</summary>
+            <p>
+              Não! O estúdio conta com maleta completa de produtos profissionais
+              e higienizados. Caso você tenha algum item específico por conta de
+              alergia ou preferência pessoal, pode trazer sem problemas.
+            </p>
+          </details>
+
+          <details class="item-duvida">
+            <summary>Com quanto tempo de antecedência devo agendar?</summary>
+            <p>
+              Para atendimentos durante a semana, recomendamos de 3 a 5 dias de
+              antecedência. Para sábados, datas comemorativas ou noivas, o ideal
+              é reservar o quanto antes.
+            </p>
+          </details>
+
+          <details class="item-duvida">
+            <summary>Como funciona o cancelamento ou remarcação?</summary>
+            <p>
+              Pedimos que qualquer ajuste de horário seja avisado pelo WhatsApp
+              com pelo menos 24 horas de antecedência para podermos reorganizar
+              a agenda com carinho.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-site">
+      <div class="container footer-conteudo">
+        <div>
+          <p class="footer-marca">Duo Studio</p>
+          <p class="footer-sub">Beleza, estética e bem-estar em um só lugar.</p>
+        </div>
+        <div class="footer-links">
+          <a href="menu.html">Início</a>
+          <a href="tratamento.html">Tratamentos</a>
+          <a href="sobre-nos.html">Sobre nós</a>
+          <a href="agendamento.html">Agendamento</a>
+        </div>
+        <p class="footer-copy">© 2026 Duo Studio</p>
+      </div>
+    </footer>
+
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
