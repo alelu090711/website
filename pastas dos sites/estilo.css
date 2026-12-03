@@ -1,0 +1,451 @@
+html {
+  scrollbar-gutter: auto;
+}
+
+:root {
+  --offwhite: #FAF7F2;
+  --nude: #E8D8C3;
+  --champagne: #C49A6C;
+  --caramelo: #8B6F5A;
+  --cafe: #3F3832;
+  --rosa-antigo: #D9A5A0;
+  --rosa-1: #f25479;
+  --rosa-2: #f26989;
+  --rosa-3: #ff057a;
+  --rosa-claro: #ff9db5;
+}
+
+/* Base: fundo, texto e rodapé sempre embaixo */
+body {
+  background-color: var(--offwhite);
+  color: var(--cafe);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Títulos */
+h1, h2, h3, .navbar-brand, .drawer-title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 600;
+  color: var(--cafe);
+}
+
+.subtitulo {
+  color: var(--caramelo);
+}
+
+/* Navbar */
+.navbar-site {
+  background-color: var(--nude);
+  color: var(--cafe);
+  border-bottom: 2px solid var(--champagne);
+}
+
+.navbar-site .navbar-brand {
+  font-size: 1.6rem;
+}
+
+.navbar-site .nav-link {
+  color: var(--cafe);
+}
+
+.navbar-site .nav-link:hover,
+.navbar-site .nav-link.active {
+  color: var(--caramelo);
+}
+
+.navbar-toggler {
+  margin-left: auto;
+  border: 1px solid var(--champagne);
+  border-radius: 12px;
+  background: transparent;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233F3832' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M4 7h16M4 12h16M4 17h16'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100%;
+}
+
+/* Menu lateral (drawer) */
+.drawer {
+  background-color: var(--offwhite);
+  color: var(--cafe);
+}
+
+.drawer .nav-link {
+  padding: .75rem 0;
+  font-size: 1.1rem;
+}
+
+/* Botão principal (agendar) */
+.btn-agendar {
+  white-space: nowrap;
+  flex-shrink: 0;
+  display: inline-block;
+  background-color: var(--champagne);
+  color: var(--cafe);
+  border: 1px solid var(--champagne);
+  padding: .75rem 1.75rem;
+  border-radius: 999px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-decoration: none;
+  transition: background-color .25s, color .25s, transform .25s;
+}
+
+.btn-agendar:hover {
+  background-color: var(--cafe);
+  border-color: var(--cafe);
+  color: var(--offwhite);
+  transform: translateY(-2px);
+}
+
+.btn-agendar:focus-visible {
+  outline: 2px solid var(--cafe);
+  outline-offset: 3px;
+}
+
+.navbar-site .btn-agendar {
+  padding: .5rem 1.25rem;
+}
+
+/* Botão da barra: escondido por padrão */
+.btn-agendar-pc {
+  display: none;
+}
+
+/* Botão secundário */
+.btn-site {
+  background-color: var(--caramelo);
+  color: var(--offwhite);
+  border: 0;
+  padding: .6rem 1.2rem;
+  border-radius: 8px;
+}
+
+.btn-site:hover {
+  background-color: var(--cafe);
+}
+
+/* Cards e linha decorativa */
+.card-site {
+  background-color: var(--nude);
+  border: 1px solid var(--champagne);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.linha-dourada {
+  border: 0;
+  height: 2px;
+  background-color: var(--champagne);
+}
+
+/* ===== Rosa-antigo ===== */
+.bg-rosa-antigo {
+  background-color: var(--rosa-antigo);
+}
+
+.text-rosa-antigo {
+  color: var(--rosa-antigo);
+}
+
+.card-rosa {
+  background-color: var(--rosa-antigo);
+  color: var(--cafe);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.rosa-titulo {
+  color: var(--cafe);
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.rosa-descricao {
+  max-width: 45ch;
+  color: var(--cafe);
+}
+
+/* Seção principal (hero) */
+.hero {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  padding-block: 3rem;
+}
+
+.hero-etiqueta {
+  color: var(--caramelo);
+  text-transform: uppercase;
+  letter-spacing: .15em;
+  font-size: .85rem;
+  margin-bottom: .5rem;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+}
+
+.hero-descricao {
+  max-width: 45ch;
+  margin-block: 1rem 1.75rem;
+}
+
+/* A caixa nude aparece mesmo se a foto não carregar */
+.hero-imagem {
+  background-color: var(--nude);
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+}
+
+.hero-imagem img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Seção roxa com ondas em movimento */
+.secao-destaque {
+  --onda-raio: 120px;
+  --onda-tile: calc(var(--onda-raio) * 2);
+
+  position: relative;
+  isolation: isolate;
+  background-color: var(--rosa-2);
+  color: var(--offwhite);
+  padding-block: 5rem;
+}
+
+/* As duas camadas de onda ficam na parte de baixo da seção */
+.secao-destaque::before,
+.secao-destaque::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: var(--onda-raio);
+  margin-top: -1px;
+  background-repeat: repeat-x;
+  background-size: var(--onda-tile) var(--onda-raio);
+  pointer-events: none;
+}
+
+/* Onda de trás: mais clara, anda para a esquerda, mais devagar */
+.secao-destaque::before {
+  z-index: -1;
+  background-image: radial-gradient(circle var(--onda-raio) at 50% 0, var(--rosa-claro) 99.5%, transparent 100%);
+  background-position: calc(var(--onda-tile) / 2) 0;
+  animation: ondas-tras 12s linear infinite;
+}
+
+/* Onda da frente: mesma cor da seção, para se fundir com ela */
+.secao-destaque::after {
+  background-image: radial-gradient(circle var(--onda-raio) at 50% 0, var(--rosa-2) 99.5%, transparent 100%);
+  background-position: 0 0;
+  animation: ondas-frente 8s linear infinite;
+}
+
+@keyframes ondas-frente {
+  from { background-position: 0 0; }
+  to   { background-position: var(--onda-tile) 0; }
+}
+
+@keyframes ondas-tras {
+  from { background-position: calc(var(--onda-tile) / 2) 0; }
+  to   { background-position: calc(var(--onda-tile) / -2) 0; }
+}
+
+/* Título da seção roxa: café para ter contraste com o rosa */
+.destaque-titulo {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  line-height: 1.3;
+  color: var(--cafe);
+  margin-bottom: 0;
+}
+
+/* ===== Seção roxa: texto e imagem lado a lado ===== */
+.destaque-conteudo {
+  display: grid;
+  grid-template-columns: 1fr;   /* celular: um embaixo do outro */
+  gap: 2.5rem;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .destaque-conteudo {
+    grid-template-columns: 1fr 1.4fr;   /* PC: texto à esquerda, imagem à direita */
+    gap: 4rem;
+  }
+}
+
+/* ===== Moldura da imagem: contorno branco ===== */
+.destaque-midia {
+  margin: 0;                              /* remove o espaço padrão do figure */
+  border: 6px solid #FFFFFF;              /* contorno branco */
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+  aspect-ratio: 16 / 9;
+  background-color: var(--rosa-3);        /* aparece se a imagem não carregar */
+}
+
+.destaque-midia img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* A seção seguinte precisa de espaço em cima, senão as ondas cobrem o conteúdo */
+.depois-destaque {
+  padding-top: 8rem;
+}
+
+/* ===== Cards em grade 2 x 2 ===== */
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;          /* celular: um embaixo do outro */
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);   /* tablet e PC: dois por linha */
+  }
+}
+
+/* Base do card, usando variáveis para trocar a cor facilmente */
+.card-tema {
+  --cor-card: var(--nude);
+  --cor-texto: var(--cafe);
+  --cor-borda: var(--champagne);
+
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--cor-borda);
+  border-radius: 16px;
+  background-color: var(--cor-card);
+  color: var(--cor-texto);
+}
+
+.card-tema .card-body {
+  padding: 1.5rem;
+}
+
+.card-tema .card-title {
+  font-size: 1.6rem;
+  margin-bottom: .5rem;
+  color: var(--cor-texto);
+}
+
+.card-tema .card-text {
+  margin: 0;
+}
+
+/* Imagem no topo, com proporção fixa */
+.card-imagem {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background-color: var(--rosa-claro);
+}
+
+/* Temas de cor: cada card escolhe um */
+.tema-nude {
+  --cor-card: var(--nude);
+  --cor-texto: var(--cafe);
+  --cor-borda: var(--champagne);
+}
+
+.tema-rosa {
+  --cor-card: var(--rosa-2);
+  --cor-texto: var(--cafe);
+  --cor-borda: var(--rosa-1);
+}
+
+.tema-cafe {
+  --cor-card: var(--cafe);
+  --cor-texto: var(--offwhite);
+  --cor-borda: var(--cafe);
+}
+
+.tema-champagne {
+  --cor-card: var(--champagne);
+  --cor-texto: var(--cafe);
+  --cor-borda: var(--champagne);
+}
+
+/* Respeita quem prefere menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  .secao-destaque::before,
+  .secao-destaque::after {
+    animation: none;
+  }
+}
+
+/* Rodapé */
+footer {
+  background-color: var(--cafe);
+  color: var(--offwhite);
+}
+
+/* ===== Celular e tablet (abaixo de 992px, igual ao Bootstrap) ===== */
+@media (max-width: 991.98px) {
+  .drawer .btn-agendar {
+    display: block;
+    text-align: center;
+    margin-top: 1rem;
+  }
+}
+
+/* ===== PC e notebook (a partir de 992px, igual ao Bootstrap) ===== */
+@media (min-width: 992px) {
+  .navbar-site .btn-agendar-mobile {
+    display: none !important;
+  }
+
+  .navbar-site .btn-agendar-pc {
+    display: inline-block;
+    margin-left: 1.5rem;
+  }
+}
+
+/* ===== Ondas menores no celular ===== */
+@media (max-width: 767.98px) {
+  .secao-destaque {
+    --onda-raio: 60px;
+  }
+
+  .depois-destaque {
+    padding-top: 4rem;
+  }
+}
+
+/* ===== Layout do hero em telas grandes ===== */
+@media (min-width: 1024px) {
+  .hero {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    padding-block: 5rem;
+  }
+
+  .hero-imagem {
+    aspect-ratio: 4 / 5;
+    max-height: 75vh;
+  }
+}
