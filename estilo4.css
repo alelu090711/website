@@ -1,0 +1,355 @@
+html {
+  scrollbar-gutter: auto;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --offwhite: #FAF7F2;
+  --nude: #E8D8C3;
+  --champagne: #C49A6C;
+  --caramelo: #8B6F5A;
+  --cafe: #3F3832;
+  --rosa-antigo: #D9A5A0;
+
+  --fonte-texto: "Playpen Sans", "Playwrite AU SA", cursive, sans-serif;
+  --fonte-titulo: "Imperial Script", cursive;
+  --fonte-subtitulo: "Story Script", cursive;
+}
+
+body {
+  font-family: var(--fonte-texto);
+  background-color: var(--offwhite);
+  color: var(--cafe);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.65;
+}
+
+main {
+  flex: 1;
+}
+
+h1, h2, .navbar-brand, .drawer-title, .footer-marca, .modal-title {
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  color: var(--cafe);
+}
+
+h3, .etiqueta {
+  font-family: var(--fonte-subtitulo);
+  font-weight: 400;
+}
+
+.navbar-site {
+  background-color: rgba(232, 216, 195, .94);
+  backdrop-filter: blur(8px);
+  border-bottom: 2px solid var(--champagne);
+  padding-block: .55rem;
+}
+
+.navbar-site .navbar-brand {
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.navbar-site .navbar-nav {
+  gap: .25rem 1.25rem;
+}
+
+.navbar-site .nav-link {
+  color: var(--cafe);
+  font-weight: 500;
+}
+
+.navbar-site .nav-link:hover,
+.navbar-site .nav-link.active {
+  color: var(--caramelo);
+}
+
+.navbar-site .nav-link.active {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.navbar-toggler {
+  margin-left: auto;
+  border: 1px solid var(--champagne);
+  border-radius: 12px;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233F3832' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M4 7h16M4 12h16M4 17h16'/%3E%3C/svg%3E") !important;
+}
+
+.drawer {
+  background-color: var(--offwhite);
+  color: var(--cafe);
+}
+
+.drawer-title {
+  font-size: 2rem;
+}
+
+.btn-agendar {
+  white-space: nowrap;
+  display: inline-block;
+  background-color: var(--champagne);
+  color: var(--cafe);
+  border: 1px solid var(--champagne);
+  padding: .75rem 1.75rem;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color .25s, border-color .25s, color .25s, transform .25s;
+}
+
+.btn-agendar:hover {
+  background-color: var(--cafe);
+  border-color: var(--cafe);
+  color: var(--offwhite);
+  transform: translateY(-2px);
+}
+
+.navbar-site .btn-agendar {
+  padding: .5rem 1.25rem;
+}
+
+.btn-agendar-pc {
+  display: none;
+}
+
+/* Cabeçalho com foto de fundo */
+.cabecalho-agenda {
+  background-image:
+    linear-gradient(120deg, rgba(232, 216, 195, .93), rgba(217, 165, 160, .86)),
+    url("https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid var(--champagne);
+  padding-block: 3.5rem 2.75rem;
+}
+
+.etiqueta {
+  color: var(--caramelo);
+  letter-spacing: .12em;
+  font-size: 1.15rem;
+  margin-bottom: .4rem;
+}
+
+.cabecalho-agenda h1 {
+  font-size: clamp(2.8rem, 5.5vw, 4.3rem);
+  line-height: 1.05;
+  margin-bottom: .75rem;
+}
+
+.cabecalho-descricao {
+  max-width: 56ch;
+  margin: 0;
+}
+
+/* Formulário e Resumo */
+.secao-formulario {
+  padding-block: 3.75rem;
+}
+
+.agenda-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.card-formulario {
+  background-color: var(--nude);
+  border: 1px solid var(--champagne);
+  border-radius: 20px;
+  padding: 2rem;
+}
+
+.card-formulario h3,
+.card-resumo h3 {
+  font-size: 2rem;
+  margin-bottom: 1.25rem;
+}
+
+.campo-duo {
+  background-color: var(--offwhite);
+  border: 1px solid var(--champagne);
+  border-radius: 12px;
+  color: var(--cafe);
+  padding: .65rem .9rem;
+}
+
+.campo-duo:focus {
+  border-color: var(--cafe);
+  box-shadow: 0 0 0 .2rem rgba(196, 154, 108, .35);
+}
+
+.horarios-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+
+.btn-horario {
+  padding: .45rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--champagne);
+  background-color: var(--offwhite);
+  color: var(--cafe);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color .2s, color .2s;
+}
+
+.btn-horario:hover,
+.btn-horario.active {
+  background-color: var(--cafe);
+  border-color: var(--cafe);
+  color: var(--offwhite);
+}
+
+.coluna-resumo {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.card-resumo {
+  background-color: var(--rosa-antigo);
+  border: 1px solid rgba(63, 56, 50, .15);
+  border-radius: 20px;
+  padding: 2rem;
+}
+
+.lista-resumo {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+
+.lista-resumo li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: .6rem;
+  border-bottom: 1px solid rgba(63, 56, 50, .18);
+}
+
+.nota-resumo {
+  margin: 0;
+  font-size: .88rem;
+}
+
+.card-video-lateral {
+  background-color: var(--nude);
+  border: 1px solid var(--champagne);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.card-video-lateral video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+.card-video-lateral p {
+  margin: 0;
+  padding: 1rem 1.25rem;
+  font-size: .92rem;
+}
+
+.modal-duo {
+  background-color: var(--offwhite);
+  border: 2px solid var(--champagne);
+  border-radius: 20px;
+}
+
+.modal-title {
+  font-size: 2.3rem;
+}
+
+/* Rodapé */
+.footer-site {
+  background-color: var(--cafe);
+  color: var(--offwhite);
+  padding-block: 2.25rem;
+}
+
+.footer-conteudo {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.footer-marca {
+  font-size: 2.2rem;
+  color: var(--offwhite);
+  line-height: 1;
+  margin-bottom: .35rem;
+}
+
+.footer-sub {
+  font-size: .9rem;
+  opacity: .85;
+  margin: 0;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.footer-links a {
+  color: var(--nude);
+  text-decoration: none;
+  font-size: .95rem;
+}
+
+.footer-links a:hover {
+  color: var(--offwhite);
+  text-decoration: underline;
+}
+
+.footer-copy {
+  font-size: .85rem;
+  opacity: .75;
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .footer-conteudo {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .drawer .btn-agendar {
+    display: block;
+    text-align: center;
+    margin-top: 1.25rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .navbar-site .btn-agendar-mobile {
+    display: none !important;
+  }
+
+  .navbar-site .btn-agendar-pc {
+    display: inline-block;
+    margin-left: 1.5rem;
+  }
+
+  .agenda-grid {
+    grid-template-columns: 1.35fr 1fr;
+  }
+}

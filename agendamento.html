@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Agende seu horário no Duo Studio com Maria Isabel ou Ana Beatriz. Escolha o tratamento, a data e o melhor horário."
+    />
+    <title>Agendamento — Duo Studio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Imperial+Script&family=Playpen+Sans:wght@100..800&family=Playwrite+AU+SA:wght@100..400&family=Story+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link href="estilo4.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-site sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="menu.html">Duo Studio</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#menuLateral"
+          aria-controls="menuLateral"
+          aria-label="Abrir menu"
+        >
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+
+        <div
+          class="offcanvas offcanvas-end drawer"
+          tabindex="-1"
+          id="menuLateral"
+          aria-labelledby="menuLateralLabel"
+        >
+          <div class="offcanvas-header drawer-header">
+            <h5 class="offcanvas-title drawer-title" id="menuLateralLabel">
+              Duo Studio
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="offcanvas"
+              aria-label="Fechar menu"
+            ></button>
+          </div>
+          <div class="offcanvas-body align-items-lg-center">
+            <ul class="navbar-nav ms-lg-auto mb-3 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="menu.html">Início</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="tratamento.html">Tratamentos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="sobre-nos.html">Sobre nós</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="agendamento.html"
+                  >Agendamento</a
+                >
+              </li>
+            </ul>
+            <a href="agendamento.html" class="btn-agendar btn-agendar-mobile">
+              Agende seu momento
+            </a>
+          </div>
+        </div>
+
+        <a href="agendamento.html" class="btn-agendar btn-agendar-pc">
+          Agende seu momento
+        </a>
+      </div>
+    </nav>
+
+    <main>
+      <header class="cabecalho-agenda">
+        <div class="container">
+          <p class="etiqueta">RESERVE SEU HORÁRIO</p>
+          <h1>Agende seu momento no Duo Studio</h1>
+          <p class="cabecalho-descricao">
+            Preencha os dados abaixo para montar seu pedido de agendamento e
+            enviar diretamente para o WhatsApp da nossa equipe.
+          </p>
+        </div>
+      </header>
+
+      <section class="container secao-formulario">
+        <div class="agenda-grid">
+          <form id="formAgendamento" class="card-formulario">
+            <h3>Seus dados e escolhas</h3>
+
+            <div class="mb-3">
+              <label for="nomeCliente" class="form-label">Seu nome</label>
+              <input
+                type="text"
+                class="form-control campo-duo"
+                id="nomeCliente"
+                placeholder="Ex.: Mariana Souza"
+                required
+              />
+            </div>
+
+            <div class="mb-3">
+              <label for="whatsappCliente" class="form-label"
+                >Seu WhatsApp</label
+              >
+              <input
+                type="tel"
+                class="form-control campo-duo"
+                id="whatsappCliente"
+                placeholder="(00) 90000-0000"
+                required
+              />
+            </div>
+
+            <div class="mb-3">
+              <label for="profissional" class="form-label"
+                >Profissional desejada</label
+              >
+              <select class="form-select campo-duo" id="profissional">
+                <option value="Sem preferência">Sem preferência</option>
+                <option value="Maria Isabel">
+                  Maria Isabel (Maquiagem &amp; Visagismo)
+                </option>
+                <option value="Ana Beatriz">
+                  Ana Beatriz (Estética Facial &amp; Massagens)
+                </option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label for="servico" class="form-label">Tratamento ou Combo</label>
+              <select class="form-select campo-duo" id="servico" required>
+                <option value="Maquiagem Social">Maquiagem Social</option>
+                <option value="Noivas e Madrinhas">Noivas &amp; Madrinhas</option>
+                <option value="Automaquiagem Individual">
+                  Automaquiagem Individual
+                </option>
+                <option value="Limpeza de Pele Profunda">
+                  Limpeza de Pele Profunda
+                </option>
+                <option value="Revitalização e Glow Facial">
+                  Revitalização &amp; Glow Facial
+                </option>
+                <option value="Design de Sobrancelhas">
+                  Design de Sobrancelhas
+                </option>
+                <option value="Massagem Relaxante Aromática">
+                  Massagem Relaxante Aromática
+                </option>
+                <option value="Drenagem Linfática">Drenagem Linfática</option>
+                <option value="Massagem com Pedras Quentes">
+                  Massagem com Pedras Quentes
+                </option>
+                <option value="Combo Momento Pausa e Pele">
+                  Combo: Momento Pausa &amp; Pele
+                </option>
+                <option value="Combo Pronta para Brilhar">
+                  Combo: Pronta para Brilhar
+                </option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label for="dataAgenda" class="form-label">Data desejada</label>
+              <input
+                type="date"
+                class="form-control campo-duo"
+                id="dataAgenda"
+                required
+              />
+            </div>
+
+            <div class="mb-3">
+              <span class="form-label d-block">Horário de preferência</span>
+              <div class="horarios-botoes" id="horariosContainer">
+                <button type="button" class="btn-horario active" data-hora="09:00">
+                  09:00
+                </button>
+                <button type="button" class="btn-horario" data-hora="10:30">
+                  10:30
+                </button>
+                <button type="button" class="btn-horario" data-hora="14:00">
+                  14:00
+                </button>
+                <button type="button" class="btn-horario" data-hora="15:30">
+                  15:30
+                </button>
+                <button type="button" class="btn-horario" data-hora="17:00">
+                  17:00
+                </button>
+                <button type="button" class="btn-horario" data-hora="18:00">
+                  18:00
+                </button>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <label for="observacoes" class="form-label"
+                >Observações (opcional)</label
+              >
+              <textarea
+                class="form-control campo-duo"
+                id="observacoes"
+                rows="3"
+                placeholder="Alguma alergia, ocasião especial ou dúvida?"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-agendar w-100 text-center">
+              Confirmar e enviar pelo WhatsApp
+            </button>
+          </form>
+
+          <!-- Resumo em tempo real + Vídeo ambiente -->
+          <aside class="coluna-resumo">
+            <div class="card-resumo">
+              <h3>Resumo do seu momento</h3>
+              <ul class="lista-resumo">
+                <li>
+                  <span>Cliente:</span>
+                  <strong id="resumoNome">A preencher</strong>
+                </li>
+                <li>
+                  <span>Profissional:</span>
+                  <strong id="resumoProfissional">Sem preferência</strong>
+                </li>
+                <li>
+                  <span>Serviço:</span>
+                  <strong id="resumoServico">Maquiagem Social</strong>
+                </li>
+                <li>
+                  <span>Data:</span>
+                  <strong id="resumoData">Selecione uma data</strong>
+                </li>
+                <li>
+                  <span>Horário:</span>
+                  <strong id="resumoHora">09:00</strong>
+                </li>
+              </ul>
+              <p class="nota-resumo">
+                Atendimento de Terça a Sexta (09h às 19h) e Sábado (09h às 17h).
+              </p>
+            </div>
+
+            <div class="card-video-lateral">
+              <video
+                autoplay
+                muted
+                loop
+                playsinline
+                poster="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=80"
+              >
+                <source
+                  src="https://videos.pexels.com/video-files/4153588/4153588-uhd_2732_1440_25fps.mp4"
+                  type="video/mp4"
+                />
+              </video>
+              <p>Esperamos você com café, chá e um ambiente acolhedor.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <!-- Modal de confirmação -->
+    <div
+      class="modal fade"
+      id="modalConfirmacao"
+      tabindex="-1"
+      aria-labelledby="modalConfirmacaoLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content modal-duo">
+          <div class="modal-header border-0">
+            <h5 class="modal-title" id="modalConfirmacaoLabel">
+              Pedido pronto para envio!
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Fechar"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p id="textoConfirmacao"></p>
+          </div>
+          <div class="modal-footer border-0">
+            <button
+              type="button"
+              class="btn btn-outline-secondary rounded-pill"
+              data-bs-dismiss="modal"
+            >
+              Editar dados
+            </button>
+            <a
+              id="linkWhatsApp"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-agendar"
+            >
+              Abrir WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer-site">
+      <div class="container footer-conteudo">
+        <div>
+          <p class="footer-marca">Duo Studio</p>
+          <p class="footer-sub">
+            Beleza, estética e bem-estar • Maria Isabel &amp; Ana Beatriz
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="menu.html">Início</a>
+          <a href="tratamento.html">Tratamentos</a>
+          <a href="sobre-nos.html">Sobre nós</a>
+          <a href="agendamento.html">Agendamento</a>
+        </div>
+        <p class="footer-copy">© 2026 Duo Studio</p>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      const params = new URLSearchParams(window.location.search);
+      const servicoParam = params.get("servico");
+      const profParam = params.get("profissional");
+
+      const inputNome = document.getElementById("nomeCliente");
+      const selectProf = document.getElementById("profissional");
+      const selectServico = document.getElementById("servico");
+      const inputData = document.getElementById("dataAgenda");
+      const inputObs = document.getElementById("observacoes");
+      const botoesHora = document.querySelectorAll(".btn-horario");
+
+      let horaSelecionada = "09:00";
+
+      // Define data mínima como hoje
+      const hoje = new Date().toISOString().split("T")[0];
+      inputData.min = hoje;
+      inputData.value = hoje;
+
+      if (servicoParam) {
+        for (const opt of selectServico.options) {
+          if (opt.value.toLowerCase() === servicoParam.toLowerCase()) {
+            selectServico.value = opt.value;
+            break;
+          }
+        }
+      }
+
+      if (profParam) {
+        for (const opt of selectProf.options) {
+          if (opt.value.toLowerCase() === profParam.toLowerCase()) {
+            selectProf.value = opt.value;
+            break;
+          }
+        }
+      }
+
+      function atualizarResumo() {
+        document.getElementById("resumoNome").textContent =
+          inputNome.value.trim() || "A preencher";
+        document.getElementById("resumoProfissional").textContent =
+          selectProf.value;
+        document.getElementById("resumoServico").textContent =
+          selectServico.value;
+        document.getElementById("resumoData").textContent = inputData.value
+          ? inputData.value.split("-").reverse().join("/")
+          : "Selecione uma data";
+        document.getElementById("resumoHora").textContent = horaSelecionada;
+      }
+
+      botoesHora.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          botoesHora.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          horaSelecionada = btn.dataset.hora;
+          atualizarResumo();
+        });
+      });
+
+      [inputNome, selectProf, selectServico, inputData].forEach((el) => {
+        el.addEventListener("input", atualizarResumo);
+        el.addEventListener("change", atualizarResumo);
+      });
+
+      atualizarResumo();
+
+      document
+        .getElementById("formAgendamento")
+        .addEventListener("submit", (e) => {
+          e.preventDefault();
+
+          const dataFormatada = inputData.value.split("-").reverse().join("/");
+          const mensagem = `Olá, Duo Studio! Gostaria de agendar um horário:\n\n• Nome: ${inputNome.value.trim()}\n• Serviço: ${selectServico.value}\n• Profissional: ${selectProf.value}\n• Data: ${dataFormatada}\n• Horário: ${horaSelecionada}${
+            inputObs.value.trim()
+              ? `\n• Observações: ${inputObs.value.trim()}`
+              : ""
+          }`;
+
+          // Troque 5500000000000 pelo WhatsApp real do Duo Studio (com DDI + DDD)
+          const numeroStudio = "5500000000000";
+          const urlWhats = `https://wa.me/${numeroStudio}?text=${encodeURIComponent(
+            mensagem
+          )}`;
+
+          document.getElementById("textoConfirmacao").textContent =
+            `Tudo pronto, ${inputNome.value.trim()}! Seu pedido para ${selectServico.value} com ${selectProf.value} no dia ${dataFormatada} às ${horaSelecionada} está preparado.`;
+          document.getElementById("linkWhatsApp").href = urlWhats;
+
+          const modal = new bootstrap.Modal(
+            document.getElementById("modalConfirmacao")
+          );
+          modal.show();
+        });
+    </script>
+  </body>
+</html>
