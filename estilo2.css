@@ -11,39 +11,50 @@ html {
   --cafe: #3F3832;
   --rosa-antigo: #D9A5A0;
   --rosa-2: #f26989;
+
+  --fonte-texto: "Playpen Sans", "Playwrite AU SA", cursive, sans-serif;
+  --fonte-titulo: "Imperial Script", cursive;
+  --fonte-subtitulo: "Story Script", cursive;
 }
 
 /* Base */
 body {
-  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  font-family: var(--fonte-texto);
   background-color: var(--offwhite);
   color: var(--cafe);
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 main {
   flex: 1;
 }
 
-h1, h2, h3, .navbar-brand, .drawer-title {
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-weight: 600;
+h1, h2, .navbar-brand, .drawer-title, .footer-marca {
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
   color: var(--cafe);
+}
+
+h3, .etiqueta, .categoria-resumo, .servico-tag {
+  font-family: var(--fonte-subtitulo);
+  font-weight: 400;
 }
 
 /* ===== Navbar e Drawer ===== */
 .navbar-site {
-  background-color: var(--nude);
+  background-color: rgba(232, 216, 195, .94);
+  backdrop-filter: blur(8px);
   color: var(--cafe);
   border-bottom: 2px solid var(--champagne);
-  padding-block: .65rem;
+  padding-block: .55rem;
 }
 
 .navbar-site .navbar-brand {
-  font-size: 1.65rem;
+  font-size: 2.2rem;
+  line-height: 1;
 }
 
 .navbar-site .navbar-nav {
@@ -62,7 +73,9 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 .navbar-site .nav-link.active {
-  font-weight: 600;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 6px;
 }
 
 .navbar-toggler {
@@ -84,9 +97,13 @@ h1, h2, h3, .navbar-brand, .drawer-title {
   color: var(--cafe);
 }
 
+.drawer-title {
+  font-size: 2rem;
+}
+
 .drawer .nav-link {
   padding: .75rem 0;
-  font-size: 1.1rem;
+  font-size: 1.05rem;
 }
 
 /* Botão principal */
@@ -100,7 +117,6 @@ h1, h2, h3, .navbar-brand, .drawer-title {
   padding: .75rem 1.75rem;
   border-radius: 999px;
   font-weight: 600;
-  letter-spacing: .03em;
   text-decoration: none;
   transition: background-color .25s, border-color .25s, color .25s, transform .25s;
 }
@@ -112,13 +128,6 @@ h1, h2, h3, .navbar-brand, .drawer-title {
   transform: translateY(-2px);
 }
 
-.btn-agendar:focus-visible,
-.chip-categoria:focus-visible,
-.servico-link:focus-visible {
-  outline: 2px solid var(--cafe);
-  outline-offset: 3px;
-}
-
 .navbar-site .btn-agendar {
   padding: .5rem 1.25rem;
 }
@@ -127,31 +136,33 @@ h1, h2, h3, .navbar-brand, .drawer-title {
   display: none;
 }
 
-/* ===== Cabeçalho da página ===== */
+/* ===== Cabeçalho com imagem de fundo ===== */
 .cabecalho-pagina {
-  background-color: var(--nude);
+  background-image:
+    linear-gradient(120deg, rgba(232, 216, 195, .93), rgba(250, 247, 242, .88)),
+    url("https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
   border-bottom: 1px solid var(--champagne);
-  padding-block: 3.5rem 3rem;
+  padding-block: 3.75rem 3rem;
 }
 
 .etiqueta {
   color: var(--caramelo);
-  text-transform: uppercase;
-  letter-spacing: .15em;
-  font-size: .8rem;
-  font-weight: 600;
-  margin-bottom: .5rem;
+  letter-spacing: .12em;
+  font-size: 1.15rem;
+  margin-bottom: .4rem;
 }
 
 .cabecalho-pagina h1 {
-  font-size: clamp(2.1rem, 4.8vw, 3.2rem);
-  line-height: 1.1;
-  max-width: 18ch;
+  font-size: clamp(2.8rem, 5.5vw, 4.4rem);
+  line-height: 1.05;
+  max-width: 19ch;
   margin-bottom: 1rem;
 }
 
 .cabecalho-descricao {
-  max-width: 56ch;
+  max-width: 58ch;
   margin-bottom: 1.75rem;
 }
 
@@ -163,18 +174,20 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 
 .chip-categoria {
   display: inline-block;
-  padding: .45rem 1.1rem;
+  padding: .5rem 1.2rem;
   border-radius: 999px;
   background-color: var(--offwhite);
   color: var(--cafe);
   border: 1px solid var(--champagne);
   text-decoration: none;
   font-size: .92rem;
-  font-weight: 500;
+  font-weight: 600;
+  cursor: pointer;
   transition: background-color .2s, color .2s, border-color .2s;
 }
 
-.chip-categoria:hover {
+.chip-categoria:hover,
+.chip-categoria.active {
   background-color: var(--cafe);
   border-color: var(--cafe);
   color: var(--offwhite);
@@ -183,7 +196,7 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 /* ===== Seções de categorias ===== */
 .secao-categoria {
   padding-block: 4rem;
-  scroll-margin-top: 1.5rem;
+  scroll-margin-top: 4.5rem;
 }
 
 .secao-alternada {
@@ -200,7 +213,8 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 .categoria-topo h2 {
-  font-size: clamp(1.9rem, 3.5vw, 2.5rem);
+  font-size: clamp(2.5rem, 4.5vw, 3.5rem);
+  line-height: 1.05;
   margin-bottom: 0;
 }
 
@@ -208,23 +222,23 @@ h1, h2, h3, .navbar-brand, .drawer-title {
   max-width: 44ch;
   margin: 0;
   color: var(--caramelo);
+  font-size: 1.2rem;
 }
 
-/* Grade de serviços */
+/* Grade de serviços com fotos */
 .grade-tratamentos {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.5rem;
+  gap: 1.75rem;
 }
 
 .card-servico {
   background-color: var(--nude);
   border: 1px solid var(--champagne);
-  border-radius: 16px;
-  padding: 1.75rem;
+  border-radius: 18px;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
-  gap: .85rem;
   transition: transform .25s, box-shadow .25s;
 }
 
@@ -233,8 +247,23 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 .card-servico:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 10px 24px rgba(63, 56, 50, .1);
+  transform: translateY(-5px);
+  box-shadow: 0 14px 28px rgba(63, 56, 50, .12);
+}
+
+.servico-foto {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+.servico-conteudo {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  flex: 1;
 }
 
 .servico-topo {
@@ -245,11 +274,8 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 .servico-tag {
-  font-size: .75rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: .1em;
-  padding: .25rem .7rem;
+  font-size: 1rem;
+  padding: .2rem .85rem;
   border-radius: 999px;
   background-color: var(--rosa-antigo);
   color: var(--cafe);
@@ -262,25 +288,25 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 .card-servico h3 {
-  font-size: 1.6rem;
+  font-size: 1.85rem;
   margin-bottom: 0;
 }
 
 .card-servico p {
   margin-bottom: 0;
-  font-size: .96rem;
+  font-size: .94rem;
 }
 
 .servico-lista {
   margin: 0;
   padding-left: 1.15rem;
-  font-size: .92rem;
+  font-size: .9rem;
   color: var(--caramelo);
 }
 
 .servico-link {
   margin-top: auto;
-  padding-top: .6rem;
+  padding-top: .5rem;
   align-self: flex-start;
   color: var(--cafe);
   font-weight: 600;
@@ -294,12 +320,31 @@ h1, h2, h3, .navbar-brand, .drawer-title {
   border-color: var(--cafe);
 }
 
-/* ===== Combos Duo ===== */
+/* ===== Combos Duo com vídeo de fundo ===== */
 .secao-combos {
+  position: relative;
+  overflow: hidden;
   background-color: var(--cafe);
   color: var(--offwhite);
   padding-block: 4.5rem;
-  scroll-margin-top: 1.5rem;
+  scroll-margin-top: 4.5rem;
+}
+
+.combos-video-fundo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: .26;
+  pointer-events: none;
+}
+
+.combos-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(63, 56, 50, .82), rgba(63, 56, 50, .9));
+  pointer-events: none;
 }
 
 .etiqueta-clara {
@@ -329,6 +374,7 @@ h1, h2, h3, .navbar-brand, .drawer-title {
   display: flex;
   flex-direction: column;
   gap: 1rem;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, .2);
 }
 
 .combo-nude {
@@ -340,7 +386,7 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 .card-combo h3 {
-  font-size: 1.8rem;
+  font-size: 2rem;
   margin: 0;
 }
 
@@ -373,7 +419,7 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 .duvidas-cabecalho h2 {
-  font-size: clamp(1.85rem, 3.5vw, 2.4rem);
+  font-size: clamp(2.4rem, 4.5vw, 3.3rem);
   margin: 0;
 }
 
@@ -392,7 +438,7 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 .item-duvida summary {
   cursor: pointer;
   font-weight: 600;
-  font-size: 1.05rem;
+  font-size: 1.02rem;
   list-style: none;
   display: flex;
   justify-content: space-between;
@@ -434,15 +480,15 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 .footer-marca {
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 1.5rem;
-  font-weight: 600;
-  margin-bottom: .2rem;
+  font-size: 2.2rem;
+  color: var(--offwhite);
+  line-height: 1;
+  margin-bottom: .35rem;
 }
 
 .footer-sub {
   font-size: .9rem;
-  opacity: .8;
+  opacity: .85;
   margin: 0;
 }
 
@@ -470,16 +516,7 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  .btn-agendar,
-  .chip-categoria,
-  .card-servico,
-  .servico-link {
-    transition: none;
-  }
+  html { scroll-behavior: auto; }
 }
 
 /* ===== Responsividade ===== */
@@ -489,10 +526,7 @@ h1, h2, h3, .navbar-brand, .drawer-title {
     align-items: flex-end;
   }
 
-  .grade-tratamentos {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
+  .grade-tratamentos,
   .grade-combos {
     grid-template-columns: repeat(2, 1fr);
   }

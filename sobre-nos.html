@@ -5,55 +5,57 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Conheça a história, as profissionais e o espaço do Duo Studio — beleza, estética e bem-estar."
+      content="Conheça a história, o espaço e as profissionais Maria Isabel e Ana Beatriz do Duo Studio — beleza, estética e bem-estar."
     />
     <title>Sobre Nós — Duo Studio</title>
     <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
-      integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe"
       crossorigin="anonymous"
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Imperial+Script&family=Playpen+Sans:wght@100..800&family=Playwrite+AU+SA:wght@100..400&family=Story+Script&display=swap"
       rel="stylesheet"
     />
     <link href="estilo3.css" rel="stylesheet" />
   </head>
   <body>
-    <nav class="navbar lg:navbar-expand navbar-site">
+    <nav class="navbar navbar-expand-lg navbar-site sticky-top">
       <div class="container">
         <a class="navbar-brand" href="menu.html">Duo Studio</a>
+
         <button
           class="navbar-toggler"
           type="button"
-          data-bs-toggle="drawer"
-          data-bs-target="#navbarNav"
-          aria-controls="navbarNav"
-          aria-expanded="false"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#menuLateral"
+          aria-controls="menuLateral"
           aria-label="Abrir menu"
         >
           <span class="navbar-toggler-icon" aria-hidden="true"></span>
         </button>
-        <dialog
-          class="drawer drawer-end"
+
+        <div
+          class="offcanvas offcanvas-end drawer"
           tabindex="-1"
-          id="navbarNav"
-          aria-labelledby="navbarNavLabel"
+          id="menuLateral"
+          aria-labelledby="menuLateralLabel"
         >
-          <div class="drawer-header">
-            <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+          <div class="offcanvas-header drawer-header">
+            <h5 class="offcanvas-title drawer-title" id="menuLateralLabel">
+              Duo Studio
+            </h5>
             <button
               type="button"
               class="btn-close"
-              data-bs-dismiss="drawer"
+              data-bs-dismiss="offcanvas"
               aria-label="Fechar menu"
             ></button>
           </div>
-          <div class="drawer-body">
-            <ul class="navbar-nav">
+          <div class="offcanvas-body align-items-lg-center">
+            <ul class="navbar-nav ms-lg-auto mb-3 mb-lg-0">
               <li class="nav-item">
                 <a class="nav-link" href="menu.html">Início</a>
               </li>
@@ -68,30 +70,35 @@
                   >Sobre nós</a
                 >
               </li>
+              <li class="nav-item">
+                <a class="nav-link" href="agendamento.html">Agendamento</a>
+              </li>
             </ul>
-            <a href="agendamento.html" class="btn-agendar btn-agendar-mobile"
-              >Agende seu momento</a
-            >
+            <a href="agendamento.html" class="btn-agendar btn-agendar-mobile">
+              Agende seu momento
+            </a>
           </div>
-        </dialog>
-        <a href="agendamento.html" class="btn-agendar btn-agendar-pc"
-          >Agende seu momento</a
-        >
+        </div>
+
+        <a href="agendamento.html" class="btn-agendar btn-agendar-pc">
+          Agende seu momento
+        </a>
       </div>
     </nav>
 
     <main>
-      <!-- Introdução: Nossa História -->
+      <!-- Introdução: Nossa História com imagem de fundo -->
       <header class="historia-hero">
         <div class="container historia-grid">
           <div>
             <p class="etiqueta">NOSSA HISTÓRIA</p>
             <h1>Duas trajetórias unidas pelo cuidado genuíno.</h1>
             <p class="historia-texto">
-              O Duo Studio nasceu do desejo de criar um refúgio acolhedor, longe
-              da pressa dos salões tradicionais. Aqui, cada horário é reservado
-              exclusivamente para você, unindo técnica apurada, escuta atenta e
-              um ambiente preparado para desacelerar.
+              O Duo Studio nasceu do sonho de Maria Isabel e Ana Beatriz de
+              criar um refúgio acolhedor, longe da pressa dos salões
+              tradicionais. Aqui, cada horário é reservado exclusivamente para
+              você, unindo técnica apurada, escuta atenta e um ambiente preparado
+              para desacelerar.
             </p>
             <div class="historia-numeros">
               <div class="numero-item">
@@ -110,7 +117,7 @@
               “Cuidar da aparência é também cuidar de como você se sente por
               dentro — com leveza, calma e respeito à sua beleza natural.”
             </p>
-            <span>— Equipe Duo Studio</span>
+            <span>— Maria Isabel &amp; Ana Beatriz</span>
           </aside>
         </div>
       </header>
@@ -124,42 +131,68 @@
 
         <div class="grade-dupla">
           <article class="card-profissional">
-            <div class="perfil-cabecalho">
-              <div class="perfil-avatar" aria-hidden="true">M</div>
-              <div>
-                <p class="perfil-cargo">Maquiagem &amp; Visagismo</p>
-                <h3>Maria Isabel</h3>
-              </div>
+            <div class="perfil-foto-topo">
+              <img
+                src="https://images.unsplash.com/photo-1522335789203-9ed902846671?q=80&w=1200&auto=format&fit=crop"
+                alt="Bancada de maquiagem e visagismo de Maria Isabel"
+              />
             </div>
-            <p class="perfil-bio">
-              Especialista em beleza real e acabamentos luminosos, acredita que
-              a maquiagem deve realçar os traços únicos de cada pessoa sem
-              pesar ou esconder sua identidade.
-            </p>
-            <div class="perfil-tags">
-              <span>Maquiagem Social</span>
-              <span>Noivas</span>
-              <span>Automaquiagem</span>
+            <div class="perfil-corpo">
+              <div class="perfil-cabecalho">
+                <div class="perfil-avatar" aria-hidden="true">M</div>
+                <div>
+                  <p class="perfil-cargo">Maquiagem &amp; Visagismo</p>
+                  <h3>Maria Isabel</h3>
+                </div>
+              </div>
+              <p class="perfil-bio">
+                Especialista em beleza real e acabamentos luminosos, acredita
+                que a maquiagem deve realçar os traços únicos de cada pessoa sem
+                pesar ou esconder sua identidade.
+              </p>
+              <div class="perfil-tags">
+                <span>Maquiagem Social</span>
+                <span>Noivas</span>
+                <span>Automaquiagem</span>
+              </div>
+              <a
+                href="agendamento.html?profissional=Maria%20Isabel"
+                class="perfil-link"
+                >Agendar com Maria Isabel →</a
+              >
             </div>
           </article>
 
           <article class="card-profissional perfil-rosa">
-            <div class="perfil-cabecalho">
-              <div class="perfil-avatar" aria-hidden="true">A</div>
-              <div>
-                <p class="perfil-cargo">Estética Facial &amp; Bem-estar</p>
-                <h3>Ana Beatriz </h3>
-              </div>
+            <div class="perfil-foto-topo">
+              <img
+                src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=80"
+                alt="Cuidados faciais e bem-estar com Ana Beatriz"
+              />
             </div>
-            <p class="perfil-bio">
-              Dedicada à saúde da pele e ao relaxamento corporal, combina
-              protocolos personalizados de estética facial com técnicas
-              terapêuticas de massagem.
-            </p>
-            <div class="perfil-tags">
-              <span>Limpeza de Pele</span>
-              <span>Glow Facial</span>
-              <span>Massagens</span>
+            <div class="perfil-corpo">
+              <div class="perfil-cabecalho">
+                <div class="perfil-avatar" aria-hidden="true">A</div>
+                <div>
+                  <p class="perfil-cargo">Estética Facial &amp; Bem-estar</p>
+                  <h3>Ana Beatriz</h3>
+                </div>
+              </div>
+              <p class="perfil-bio">
+                Dedicada à saúde da pele e ao relaxamento corporal, combina
+                protocolos personalizados de estética facial com técnicas
+                terapêuticas de massagem.
+              </p>
+              <div class="perfil-tags">
+                <span>Limpeza de Pele</span>
+                <span>Glow Facial</span>
+                <span>Massagens</span>
+              </div>
+              <a
+                href="agendamento.html?profissional=Ana%20Beatriz"
+                class="perfil-link"
+                >Agendar com Ana Beatriz →</a
+              >
             </div>
           </article>
         </div>
@@ -178,8 +211,8 @@
               <span class="pilar-numero">01</span>
               <h3>Tempo sem pressa</h3>
               <p>
-                Respeitamos o ritmo do seu atendimento, com pausas entre horários
-                para garantir tranquilidade e higiene impecável.
+                Respeitamos o ritmo do seu atendimento, com pausas entre
+                horários para garantir tranquilidade e higiene impecável.
               </p>
             </article>
 
@@ -200,6 +233,51 @@
                 diferentes tipos e sensibilidades de pele.
               </p>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Galeria + Vídeo do Estúdio -->
+      <section class="container secao-galeria">
+        <div class="secao-cabecalho">
+          <p class="etiqueta">DETALHES DO ESTÚDIO</p>
+          <h2>Um pedacinho do nosso cantinho</h2>
+        </div>
+
+        <div class="galeria-grid">
+          <div class="galeria-video">
+            <video
+              autoplay
+              muted
+              loop
+              playsinline
+              controls
+              poster="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1200&q=80"
+            >
+              <source
+                src="https://videos.pexels.com/video-files/6443762/6443762-uhd_2560_1080_25fps.mp4"
+                type="video/mp4"
+              />
+            </video>
+          </div>
+
+          <div class="galeria-fotos">
+            <img
+              src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80"
+              alt="Ambiente iluminado do estúdio"
+            />
+            <img
+              src="https://images.unsplash.com/photo-1696497327672-2bdce2e033dd?auto=format&fit=crop&w=1000&q=80"
+              alt="Séruns selecionados para estética facial"
+            />
+            <img
+              src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1000&q=80"
+              alt="Sala preparada para massagens relaxantes"
+            />
+            <img
+              src="https://images.unsplash.com/photo-1470259078422-826894b933aa?auto=format&fit=crop&w=1000&q=80"
+              alt="Detalhes de beleza e bem-estar"
+            />
           </div>
         </div>
       </section>
@@ -239,7 +317,9 @@
       <div class="container footer-conteudo">
         <div>
           <p class="footer-marca">Duo Studio</p>
-          <p class="footer-sub">Beleza, estética e bem-estar em um só lugar.</p>
+          <p class="footer-sub">
+            Beleza, estética e bem-estar • Maria Isabel &amp; Ana Beatriz
+          </p>
         </div>
         <div class="footer-links">
           <a href="menu.html">Início</a>
@@ -252,9 +332,7 @@
     </footer>
 
     <script
-      type="module"
-      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
       crossorigin="anonymous"
     ></script>
   </body>

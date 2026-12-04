@@ -11,39 +11,51 @@ html {
   --cafe: #3F3832;
   --rosa-antigo: #D9A5A0;
   --rosa-2: #f26989;
+
+  --fonte-texto: "Playpen Sans", "Playwrite AU SA", cursive, sans-serif;
+  --fonte-titulo: "Imperial Script", cursive;
+  --fonte-subtitulo: "Story Script", cursive;
+  --fonte-assinatura: "Playwrite AU SA", cursive;
 }
 
 /* Base */
 body {
-  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  font-family: var(--fonte-texto);
   background-color: var(--offwhite);
   color: var(--cafe);
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 main {
   flex: 1;
 }
 
-h1, h2, h3, .navbar-brand, .drawer-title {
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-weight: 600;
+h1, h2, .navbar-brand, .drawer-title, .footer-marca {
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
   color: var(--cafe);
+}
+
+h3, .etiqueta, .perfil-cargo, .pilar-numero {
+  font-family: var(--fonte-subtitulo);
+  font-weight: 400;
 }
 
 /* ===== Navbar e Drawer ===== */
 .navbar-site {
-  background-color: var(--nude);
+  background-color: rgba(232, 216, 195, .94);
+  backdrop-filter: blur(8px);
   color: var(--cafe);
   border-bottom: 2px solid var(--champagne);
-  padding-block: .65rem;
+  padding-block: .55rem;
 }
 
 .navbar-site .navbar-brand {
-  font-size: 1.65rem;
+  font-size: 2.2rem;
+  line-height: 1;
 }
 
 .navbar-site .navbar-nav {
@@ -62,7 +74,9 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 .navbar-site .nav-link.active {
-  font-weight: 600;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 6px;
 }
 
 .navbar-toggler {
@@ -84,12 +98,15 @@ h1, h2, h3, .navbar-brand, .drawer-title {
   color: var(--cafe);
 }
 
-.drawer .nav-link {
-  padding: .75rem 0;
-  font-size: 1.1rem;
+.drawer-title {
+  font-size: 2rem;
 }
 
-/* Botão principal */
+.drawer .nav-link {
+  padding: .75rem 0;
+  font-size: 1.05rem;
+}
+
 .btn-agendar {
   white-space: nowrap;
   flex-shrink: 0;
@@ -100,7 +117,6 @@ h1, h2, h3, .navbar-brand, .drawer-title {
   padding: .75rem 1.75rem;
   border-radius: 999px;
   font-weight: 600;
-  letter-spacing: .03em;
   text-decoration: none;
   transition: background-color .25s, border-color .25s, color .25s, transform .25s;
 }
@@ -110,11 +126,6 @@ h1, h2, h3, .navbar-brand, .drawer-title {
   border-color: var(--cafe);
   color: var(--offwhite);
   transform: translateY(-2px);
-}
-
-.btn-agendar:focus-visible {
-  outline: 2px solid var(--cafe);
-  outline-offset: 3px;
 }
 
 .navbar-site .btn-agendar {
@@ -127,16 +138,18 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 
 .etiqueta {
   color: var(--caramelo);
-  text-transform: uppercase;
-  letter-spacing: .15em;
-  font-size: .8rem;
-  font-weight: 600;
-  margin-bottom: .5rem;
+  letter-spacing: .12em;
+  font-size: 1.15rem;
+  margin-bottom: .4rem;
 }
 
-/* ===== Introdução: Nossa História ===== */
+/* ===== Introdução: Nossa História com imagem de fundo ===== */
 .historia-hero {
-  background-color: var(--nude);
+  background-image:
+    linear-gradient(120deg, rgba(232, 216, 195, .93), rgba(250, 247, 242, .88)),
+    url("https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
   border-bottom: 1px solid var(--champagne);
   padding-block: 4rem;
 }
@@ -149,15 +162,14 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 .historia-hero h1 {
-  font-size: clamp(2.1rem, 4.8vw, 3.25rem);
-  line-height: 1.1;
+  font-size: clamp(2.8rem, 5.5vw, 4.4rem);
+  line-height: 1.05;
   margin-bottom: 1.1rem;
 }
 
 .historia-texto {
   max-width: 54ch;
   margin-bottom: 2rem;
-  font-size: 1.05rem;
 }
 
 .historia-numeros {
@@ -172,9 +184,9 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 .numero-item strong {
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 2.4rem;
-  line-height: 1;
+  font-family: var(--fonte-titulo);
+  font-size: 3.1rem;
+  line-height: .9;
   color: var(--cafe);
 }
 
@@ -186,24 +198,23 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 .historia-citacao {
   background-color: var(--cafe);
   color: var(--offwhite);
-  border-radius: 18px;
+  border-radius: 20px;
   padding: 2.25rem;
   border-left: 5px solid var(--champagne);
+  box-shadow: 0 14px 32px rgba(63, 56, 50, .18);
 }
 
 .historia-citacao p {
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-style: italic;
-  font-size: clamp(1.4rem, 2.5vw, 1.75rem);
-  line-height: 1.35;
+  font-family: var(--fonte-assinatura);
+  font-size: 1.15rem;
+  line-height: 1.55;
   margin-bottom: 1rem;
 }
 
 .historia-citacao span {
-  font-size: .9rem;
+  font-family: var(--fonte-subtitulo);
+  font-size: 1.35rem;
   color: var(--champagne);
-  font-weight: 600;
-  letter-spacing: .04em;
 }
 
 /* ===== As Profissionais ===== */
@@ -216,29 +227,49 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 .secao-cabecalho h2 {
-  font-size: clamp(1.9rem, 3.5vw, 2.5rem);
+  font-size: clamp(2.5rem, 4.5vw, 3.5rem);
   margin: 0;
 }
 
 .grade-dupla {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.75rem;
+  gap: 2rem;
 }
 
 .card-profissional {
   background-color: var(--nude);
   border: 1px solid var(--champagne);
-  border-radius: 18px;
-  padding: 2rem;
+  border-radius: 20px;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
-  gap: 1.1rem;
+  box-shadow: 0 10px 26px rgba(63, 56, 50, .08);
 }
 
 .card-profissional.perfil-rosa {
   background-color: var(--rosa-antigo);
   border-color: rgba(63, 56, 50, .18);
+}
+
+.perfil-foto-topo {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.perfil-foto-topo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.perfil-corpo {
+  padding: 1.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  flex: 1;
 }
 
 .perfil-cabecalho {
@@ -254,25 +285,21 @@ h1, h2, h3, .navbar-brand, .drawer-title {
   border-radius: 50%;
   background-color: var(--cafe);
   color: var(--offwhite);
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 1.8rem;
-  font-weight: 600;
+  font-family: var(--fonte-titulo);
+  font-size: 2.3rem;
   display: grid;
   place-items: center;
 }
 
 .perfil-cargo {
-  font-size: .82rem;
-  text-transform: uppercase;
-  letter-spacing: .1em;
+  font-size: 1.15rem;
   color: var(--cafe);
-  opacity: .8;
-  font-weight: 600;
-  margin-bottom: .15rem;
+  opacity: .85;
+  margin-bottom: 0;
 }
 
 .perfil-cabecalho h3 {
-  font-size: 1.7rem;
+  font-size: 2rem;
   margin: 0;
 }
 
@@ -284,8 +311,6 @@ h1, h2, h3, .navbar-brand, .drawer-title {
   display: flex;
   flex-wrap: wrap;
   gap: .5rem;
-  margin-top: auto;
-  padding-top: .5rem;
 }
 
 .perfil-tags span {
@@ -293,8 +318,22 @@ h1, h2, h3, .navbar-brand, .drawer-title {
   font-weight: 600;
   padding: .3rem .8rem;
   border-radius: 999px;
-  background-color: rgba(250, 247, 242, .7);
+  background-color: rgba(250, 247, 242, .75);
   color: var(--cafe);
+}
+
+.perfil-link {
+  margin-top: auto;
+  align-self: flex-start;
+  color: var(--cafe);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid var(--cafe);
+  transition: transform .2s;
+}
+
+.perfil-link:hover {
+  transform: translateX(4px);
 }
 
 /* ===== Nossos Pilares ===== */
@@ -319,20 +358,61 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 
 .pilar-numero {
   display: inline-block;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 1.8rem;
-  font-weight: 600;
+  font-size: 2.1rem;
   color: var(--champagne);
-  margin-bottom: .5rem;
+  margin-bottom: .25rem;
 }
 
 .card-pilar h3 {
-  font-size: 1.55rem;
+  font-size: 1.75rem;
   margin-bottom: .5rem;
 }
 
 .card-pilar p {
   margin: 0;
+}
+
+/* ===== Galeria e Vídeo ===== */
+.secao-galeria {
+  padding-top: 4.5rem;
+}
+
+.galeria-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.galeria-video {
+  border-radius: 20px;
+  overflow: hidden;
+  border: 4px solid #FFFFFF;
+  box-shadow: 0 12px 28px rgba(63, 56, 50, .14);
+  background-color: var(--cafe);
+  aspect-ratio: 16 / 10;
+}
+
+.galeria-video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.galeria-fotos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.galeria-fotos img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 8px 20px rgba(63, 56, 50, .1);
 }
 
 /* ===== Nosso Espaço e Horários ===== */
@@ -341,9 +421,13 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 .espaco-card {
-  background-color: var(--rosa-antigo);
+  background-image:
+    linear-gradient(135deg, rgba(217, 165, 160, .93), rgba(232, 216, 195, .92)),
+    url("https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1400&q=80");
+  background-size: cover;
+  background-position: center;
   border: 1px solid rgba(63, 56, 50, .14);
-  border-radius: 20px;
+  border-radius: 22px;
   padding: 2.25rem;
   display: grid;
   grid-template-columns: 1fr;
@@ -352,7 +436,7 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 .espaco-info h2 {
-  font-size: clamp(1.85rem, 3.5vw, 2.4rem);
+  font-size: clamp(2.4rem, 4.5vw, 3.3rem);
   margin-bottom: .75rem;
 }
 
@@ -362,14 +446,14 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 .espaco-horarios {
-  background-color: var(--offwhite);
+  background-color: rgba(250, 247, 242, .96);
   border: 1px solid var(--champagne);
   border-radius: 16px;
   padding: 1.75rem;
 }
 
 .espaco-horarios h3 {
-  font-size: 1.55rem;
+  font-size: 1.85rem;
   margin-bottom: 1rem;
 }
 
@@ -414,15 +498,15 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 .footer-marca {
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 1.5rem;
-  font-weight: 600;
-  margin-bottom: .2rem;
+  font-size: 2.2rem;
+  color: var(--offwhite);
+  line-height: 1;
+  margin-bottom: .35rem;
 }
 
 .footer-sub {
   font-size: .9rem;
-  opacity: .8;
+  opacity: .85;
   margin: 0;
 }
 
@@ -450,13 +534,7 @@ h1, h2, h3, .navbar-brand, .drawer-title {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  .btn-agendar {
-    transition: none;
-  }
+  html { scroll-behavior: auto; }
 }
 
 /* ===== Responsividade ===== */
@@ -496,6 +574,16 @@ h1, h2, h3, .navbar-brand, .drawer-title {
   .historia-grid {
     grid-template-columns: 1.25fr 1fr;
     gap: 3.5rem;
+  }
+
+  .galeria-grid {
+    grid-template-columns: 1.1fr 1fr;
+    align-items: stretch;
+  }
+
+  .galeria-video {
+    aspect-ratio: auto;
+    height: 100%;
   }
 
   .espaco-card {

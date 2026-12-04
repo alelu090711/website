@@ -5,55 +5,58 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Duo Studio — Beleza, estética e bem-estar em um só lugar. Duas profissionais, um só propósito: cuidar de você."
+      content="Duo Studio — Beleza, estética e bem-estar em um só lugar. Maria Isabel e Ana Beatriz: duas profissionais, um só propósito: cuidar de você."
     />
     <title>Duo Studio — Beleza, Estética e Bem-estar</title>
     <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
-      integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe"
       crossorigin="anonymous"
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Imperial+Script&family=Playpen+Sans:wght@100..800&family=Playwrite+AU+SA:wght@100..400&family=Story+Script&display=swap"
       rel="stylesheet"
     />
     <link href="estilo.css" rel="stylesheet" />
   </head>
   <body>
-    <nav class="navbar lg:navbar-expand navbar-site">
+    <!-- Barra de navegação fixa -->
+    <nav class="navbar navbar-expand-lg navbar-site sticky-top">
       <div class="container">
         <a class="navbar-brand" href="menu.html">Duo Studio</a>
+
         <button
           class="navbar-toggler"
           type="button"
-          data-bs-toggle="drawer"
-          data-bs-target="#navbarNav"
-          aria-controls="navbarNav"
-          aria-expanded="false"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#menuLateral"
+          aria-controls="menuLateral"
           aria-label="Abrir menu"
         >
           <span class="navbar-toggler-icon" aria-hidden="true"></span>
         </button>
-        <dialog
-          class="drawer drawer-end"
+
+        <div
+          class="offcanvas offcanvas-end drawer"
           tabindex="-1"
-          id="navbarNav"
-          aria-labelledby="navbarNavLabel"
+          id="menuLateral"
+          aria-labelledby="menuLateralLabel"
         >
-          <div class="drawer-header">
-            <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+          <div class="offcanvas-header drawer-header">
+            <h5 class="offcanvas-title drawer-title" id="menuLateralLabel">
+              Duo Studio
+            </h5>
             <button
               type="button"
               class="btn-close"
-              data-bs-dismiss="drawer"
+              data-bs-dismiss="offcanvas"
               aria-label="Fechar menu"
             ></button>
           </div>
-          <div class="drawer-body">
-            <ul class="navbar-nav">
+          <div class="offcanvas-body align-items-lg-center">
+            <ul class="navbar-nav ms-lg-auto mb-3 mb-lg-0">
               <li class="nav-item">
                 <a class="nav-link active" aria-current="page" href="menu.html"
                   >Início</a
@@ -65,98 +68,223 @@
               <li class="nav-item">
                 <a class="nav-link" href="sobre-nos.html">Sobre nós</a>
               </li>
+              <li class="nav-item">
+                <a class="nav-link" href="agendamento.html">Agendamento</a>
+              </li>
             </ul>
-            <!-- Botão que aparece só dentro do menu do celular -->
-            <a href="agendamento.html" class="btn-agendar btn-agendar-mobile"
-              >Agende seu momento</a
-            >
+            <a href="agendamento.html" class="btn-agendar btn-agendar-mobile">
+              Agende seu momento
+            </a>
           </div>
-        </dialog>
-        <!-- Botão que aparece só na barra, no PC e notebook -->
-        <a href="agendamento.html" class="btn-agendar btn-agendar-pc"
-          >Agende seu momento</a
-        >
+        </div>
+
+        <a href="agendamento.html" class="btn-agendar btn-agendar-pc">
+          Agende seu momento
+        </a>
       </div>
     </nav>
 
     <main>
-      <!-- Seção principal (Hero) -->
-      <section class="hero container">
-        <div class="hero-texto">
-          <p class="hero-etiqueta">DUO STUDIO • BELEZA, ESTÉTICA E BEM-ESTAR</p>
-          <h1 class="hero-titulo">
-            Duas profissionais, um só propósito: cuidar de você.
-          </h1>
-          <p class="hero-descricao">
-            Beleza, estética e bem-estar em um só lugar. Escolha seu momento e
-            agende sua experiência!
-          </p>
-          <div class="hero-acoes">
-            <a href="agendamento.html" class="btn-agendar"
-              >Agende seu momento</a
-            >
-            <a href="tratamento.html" class="btn-secundario"
-              >Ver tratamentos</a
-            >
+      <!-- Seção principal (Hero) com imagem de fundo suave e a foto original image_1.png -->
+      <section class="hero-wrapper">
+        <div class="hero container">
+          <div class="hero-texto">
+            <p class="hero-etiqueta">
+              DUO STUDIO • BELEZA, ESTÉTICA E BEM-ESTAR
+            </p>
+            <h1 class="hero-titulo">
+              Duas profissionais, um só propósito: cuidar de você.
+            </h1>
+            <p class="hero-descricao">
+              Com Maria Isabel e Ana Beatriz, beleza, estética facial e
+              bem-estar se encontram em um só lugar. Escolha o seu momento e
+              viva uma experiência preparada com calma e carinho.
+            </p>
+            <div class="hero-acoes">
+              <a href="agendamento.html" class="btn-agendar"
+                >Agende seu momento</a
+              >
+              <a href="tratamento.html" class="btn-secundario"
+                >Ver tratamentos</a
+              >
+            </div>
+
+            <div class="hero-selos">
+              <div class="selo-item">
+                <strong>Atendimento Exclusivo</strong>
+                <span>Com hora marcada</span>
+              </div>
+              <div class="selo-item">
+                <strong>Maria Isabel &amp; Ana Beatriz</strong>
+                <span>Cuidado completo em dupla</span>
+              </div>
+            </div>
           </div>
-        </div>
-        <div class="hero-imagem">
-          <img src="image_1.png" alt="Ambiente do Duo Studio" />
+
+          <div class="hero-imagem-caixa">
+            <div class="hero-imagem">
+              <!-- Única foto local mantida conforme pedido -->
+              <img src="image_1.png" alt="Ambiente do Duo Studio" />
+            </div>
+            <div class="hero-flutuante">
+              <span class="subtitulo-script">Seu refúgio de cuidado</span>
+              <p>Maquiagem • Estética Facial • Massagens</p>
+            </div>
+          </div>
         </div>
       </section>
 
-      <!-- Seção roxa/lilás com ondas em movimento -->
+      <!-- Seção rosa com ondas em movimento e VÍDEO real do estúdio -->
       <section class="secao-destaque">
         <div class="container destaque-conteudo">
           <div class="destaque-texto">
-            <span class="destaque-tag">Nosso espaço</span>
-            <p class="destaque-titulo">
+            <span class="destaque-tag">Nosso espaço em movimento</span>
+            <h2 class="destaque-titulo">
               Cada detalhe preparado para o seu momento de cuidado e
               relaxamento.
+            </h2>
+            <p class="destaque-paragrafo">
+              Do aroma suave ao toque acolhedor, criamos um ambiente para você
+              desacelerar da rotina e se sentir renovada por inteiro.
             </p>
-            <a href="sobre-nos.html" class="destaque-link"
-              >Conheça nossa história →</a
-            >
+            <a href="sobre-nos.html" class="destaque-link">
+              Conheça nossa história →
+            </a>
           </div>
 
           <figure class="destaque-midia">
-            <img
-              src="imagem_2.png"
-              alt="Espaço de atendimento e cuidados do Duo Studio"
-            />
+            <video
+              autoplay
+              muted
+              loop
+              playsinline
+              controls
+              poster="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=80"
+            >
+              <source
+                src="https://videos.pexels.com/video-files/4153588/4153588-uhd_2732_1440_25fps.mp4"
+                type="video/mp4"
+              />
+              Seu navegador não suporta a exibição de vídeos.
+            </video>
           </figure>
         </div>
       </section>
 
-      <!-- Seção rosa-antigo -->
-      <section class="bg-rosa-antigo py-5 depois-destaque">
+      <!-- Seção rosa-antigo com imagem de fundo e chamada -->
+      <section class="bg-rosa-antigo depois-destaque secao-fundo-rosa">
         <div class="container rosa-conteudo">
           <div>
-            <h2 class="rosa-titulo">Ainda não sabe qual tratamento escolher?</h2>
+            <p class="rosa-etiqueta">CONSULTORIA PERSONALIZADA</p>
+            <h2 class="rosa-titulo">
+              Ainda não sabe qual tratamento escolher?
+            </h2>
             <p class="rosa-descricao">
               Fale com a gente e encontre o cuidado ideal para o seu momento —
-              da maquiagem para ocasiões especiais às massagens relaxantes.
+              da maquiagem para ocasiões especiais aos protocolos faciais e
+              massagens relaxantes.
             </p>
           </div>
-          <a href="tratamento.html" class="btn-agendar">Explorar tratamentos</a>
+          <div class="rosa-acoes">
+            <a href="tratamento.html" class="btn-agendar"
+              >Explorar tratamentos</a
+            >
+            <a href="agendamento.html" class="btn-secundario-claro"
+              >Reservar horário</a
+            >
+          </div>
         </div>
       </section>
 
-      <!-- Card de atendimento personalizado -->
-      <section class="container pt-5 pb-3">
+      <!-- Galeria de vídeos: Bastidores de Estética e Maquiagem -->
+      <section class="container py-5">
+        <div class="cards-cabecalho text-center mx-auto">
+          <p class="hero-etiqueta">EXPERIÊNCIA SENSORIAL</p>
+          <h2>Sinta o clima do Duo Studio</h2>
+          <p class="subtitulo-sessao">
+            Pequenos registros dos nossos rituais de cuidados com a pele e
+            produção de beleza.
+          </p>
+        </div>
+
+        <div class="videos-grid">
+          <article class="video-card">
+            <div class="video-moldura">
+              <video
+                autoplay
+                muted
+                loop
+                playsinline
+                controls
+                poster="https://images.unsplash.com/photo-1621111876753-f3c4f9fc251a?auto=format&fit=crop&w=1080&q=80"
+              >
+                <source
+                  src="https://videos.pexels.com/video-files/6443762/6443762-uhd_2560_1080_25fps.mp4"
+                  type="video/mp4"
+                />
+              </video>
+            </div>
+            <div class="video-legenda">
+              <h3>Rituais de Skincare &amp; Bem-estar</h3>
+              <p>
+                Com <strong>Ana Beatriz</strong>: limpeza profunda, hidratação e
+                massagens relaxantes para devolver a leveza ao rosto e ao corpo.
+              </p>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-moldura">
+              <video
+                autoplay
+                muted
+                loop
+                playsinline
+                controls
+                poster="https://images.unsplash.com/photo-1522335789203-9ed902846671?q=80&w=1200&auto=format&fit=crop"
+              >
+                <source
+                  src="https://videos.pexels.com/video-files/3971844/3971844-hd_1920_1080_25fps.mp4"
+                  type="video/mp4"
+                />
+              </video>
+            </div>
+            <div class="video-legenda">
+              <h3>Maquiagem &amp; Realce Natural</h3>
+              <p>
+                Com <strong>Maria Isabel</strong>: acabamentos luminosos, pele
+                natural e longa duração pensada para cada ocasião especial.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Card de atendimento personalizado com foto -->
+      <section class="container pb-4">
         <div class="card-rosa">
-          <div>
+          <div class="card-rosa-foto">
+            <img
+              src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80"
+              alt="Espaço acolhedor de beleza e estética"
+            />
+          </div>
+          <div class="card-rosa-texto">
+            <span class="subtitulo-script">Cuidado em cada detalhe</span>
             <h3>Atendimento personalizado</h3>
             <p>
-              Duas profissionais dedicadas a cuidar de você com atenção,
-              carinho e técnicas pensadas para realçar sua beleza natural.
+              Maria Isabel e Ana Beatriz dedicam cada horário exclusivamente a
+              você, com atenção, escuta e técnicas pensadas para realçar sua
+              beleza natural.
             </p>
+            <a href="agendamento.html" class="btn-agendar"
+              >Agende seu momento</a
+            >
           </div>
-          <a href="agendamento.html" class="btn-agendar">Agende seu momento</a>
         </div>
       </section>
 
-      <!-- Seção: cards em grade 2 x 2 -->
+      <!-- Seção: cards em grade 2 x 2 com fotos da web -->
       <section class="container py-5">
         <div class="cards-cabecalho">
           <p class="hero-etiqueta">O QUE OFERECEMOS</p>
@@ -165,6 +293,11 @@
 
         <div class="cards-grid">
           <article class="card card-tema tema-nude">
+            <img
+              src="https://images.unsplash.com/photo-1522335789203-9ed902846671?q=80&w=1200&auto=format&fit=crop"
+              alt="Produtos e pincéis de maquiagem"
+              class="card-imagem"
+            />
             <div class="card-body">
               <h3 class="card-title">Tratamentos</h3>
               <p class="card-text">
@@ -176,17 +309,27 @@
           </article>
 
           <article class="card card-tema tema-rosa">
-          
+            <img
+              src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=80"
+              alt="Atendimento de estética facial relaxante"
+              class="card-imagem"
+            />
             <div class="card-body">
               <h3 class="card-title">Atendimento</h3>
               <p class="card-text">
-                Duas profissionais dedicadas a cuidar de você com atenção.
+                Maria Isabel e Ana Beatriz dedicadas a cuidar de você com
+                atenção.
               </p>
               <a href="sobre-nos.html" class="card-link">Conhecer a dupla →</a>
             </div>
           </article>
 
           <article class="card card-tema tema-cafe">
+            <img
+              src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1200&q=80"
+              alt="Ambiente tranquilo de spa e massagem"
+              class="card-imagem"
+            />
             <div class="card-body">
               <h3 class="card-title">Experiência</h3>
               <p class="card-text">
@@ -197,24 +340,123 @@
           </article>
 
           <article class="card card-tema tema-champagne">
+            <img
+              src="https://images.unsplash.com/photo-1696497327672-2bdce2e033dd?auto=format&fit=crop&w=1200&q=80"
+              alt="Séruns e cuidados selecionados para a pele"
+              class="card-imagem"
+            />
             <div class="card-body">
               <h3 class="card-title">Agendamento</h3>
               <p class="card-text">
-                Escolha o dia e o horário e confirme pelo WhatsApp.
+                Escolha o dia, o horário e a profissional e confirme pelo
+                WhatsApp.
               </p>
               <a href="agendamento.html" class="card-link">Agendar agora →</a>
             </div>
           </article>
         </div>
       </section>
+
+      <!-- Carrossel interativo de depoimentos (Bootstrap 5.3) -->
+      <section class="secao-depoimentos">
+        <div class="container">
+          <div class="text-center mb-4">
+            <p class="hero-etiqueta">CARINHO EM FORMA DE PALAVRAS</p>
+            <h2>Quem já viveu o momento Duo</h2>
+          </div>
+
+          <div
+            id="carrosselDepoimentos"
+            class="carousel slide"
+            data-bs-ride="carousel"
+          >
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <blockquote class="depoimento-box">
+                  <p>
+                    “Fiz limpeza de pele com a Ana Beatriz e maquiagem com a
+                    Maria Isabel para minha formatura. O espaço é tão calmo que
+                    parece um abraço!”
+                  </p>
+                  <footer>— Camila R., cliente Duo Studio</footer>
+                </blockquote>
+              </div>
+              <div class="carousel-item">
+                <blockquote class="depoimento-box">
+                  <p>
+                    “A massagem relaxante mudou minha semana. Tudo limpo,
+                    cheiroso, sem pressa e com um atendimento extremamente
+                    atencioso.”
+                  </p>
+                  <footer>— Juliana M., cliente Duo Studio</footer>
+                </blockquote>
+              </div>
+              <div class="carousel-item">
+                <blockquote class="depoimento-box">
+                  <p>
+                    “Nunca tinha acertado uma maquiagem leve que durasse a festa
+                    inteira. A Maria Isabel entendeu exatamente meu estilo.”
+                  </p>
+                  <footer>— Fernanda L., cliente Duo Studio</footer>
+                </blockquote>
+              </div>
+            </div>
+
+            <div class="depoimento-controles">
+              <button
+                class="btn-carrossel"
+                type="button"
+                data-bs-target="#carrosselDepoimentos"
+                data-bs-slide="prev"
+                aria-label="Depoimento anterior"
+              >
+                ←
+              </button>
+              <button
+                class="btn-carrossel"
+                type="button"
+                data-bs-target="#carrosselDepoimentos"
+                data-bs-slide="next"
+                aria-label="Próximo depoimento"
+              >
+                →
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer class="p-4">© 2026 Duo Studio</footer>
+    <footer class="footer-site">
+      <div class="container footer-conteudo">
+        <div>
+          <p class="footer-marca">Duo Studio</p>
+          <p class="footer-sub">
+            Beleza, estética e bem-estar • Maria Isabel &amp; Ana Beatriz
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="menu.html">Início</a>
+          <a href="tratamento.html">Tratamentos</a>
+          <a href="sobre-nos.html">Sobre nós</a>
+          <a href="agendamento.html">Agendamento</a>
+        </div>
+        <p class="footer-copy">© 2026 Duo Studio</p>
+      </div>
+    </footer>
+
+    <!-- Botão flutuante para agendar rápido -->
+    <a
+      href="agendamento.html"
+      class="btn-flutuante"
+      aria-label="Agendar horário"
+      title="Agendar horário"
+    >
+      Agendar ✨
+    </a>
 
     <script
-      type="module"
-      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
       crossorigin="anonymous"
     ></script>
   </body>
