@@ -1,0 +1,465 @@
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --azul-escuro: #0F172A;
+  --azul-medico: #1D4ED8;
+  --vermelho-anat: #C83E4D;
+  --creme: #F8F6F2;
+  --bege-osso: #EFECE6;
+  --texto: #1E293B;
+  --cinza: #475569;
+
+  --fonte-titulo: "Limelight", sans-serif;
+  --fonte-subtitulo: "Indie Flower", cursive;
+  --fonte-normal: "Montserrat", sans-serif;
+}
+
+/* Palavras normais: Montserrat */
+body {
+  font-family: var(--fonte-normal);
+  background-color: var(--creme);
+  color: var(--texto);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Títulos: Limelight */
+h1, h2, .navbar-brand, .rodape-marca {
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  letter-spacing: .02em;
+}
+
+/* Subtítulos: Indie Flower */
+h3, .subtitulo, .sistema-tag {
+  font-family: var(--fonte-subtitulo);
+  font-weight: 400;
+}
+
+/* ===== Barra de navegação ===== */
+.navbar-anatomia {
+  background-color: rgba(15, 23, 42, .96);
+  border-bottom: 3px solid var(--vermelho-anat);
+  padding-block: .7rem;
+}
+
+.navbar-anatomia .navbar-brand {
+  color: #FFFFFF;
+  font-size: 1.75rem;
+}
+
+.navbar-anatomia .nav-link {
+  color: #E2E8F0;
+  font-weight: 500;
+}
+
+.navbar-anatomia .nav-link:hover {
+  color: #FDA4AF;
+}
+
+.navbar-anatomia .navbar-toggler {
+  border-color: rgba(255, 255, 255, .4);
+}
+
+.navbar-anatomia .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* ===== Hero com imagem de fundo ===== */
+.hero-anatomia {
+  background-image:
+    linear-gradient(120deg, rgba(248, 246, 242, .94) 50%, rgba(239, 236, 230, .86) 100%),
+    url("https://images.unsplash.com/photo-1559757296-c68c34d39551?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid #CBD5E1;
+  padding-block: 4rem;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.subtitulo {
+  color: var(--vermelho-anat);
+  font-size: 1.35rem;
+  margin-bottom: .3rem;
+}
+
+.hero-anatomia h1 {
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  color: var(--azul-escuro);
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.hero-texto {
+  max-width: 54ch;
+  color: var(--cinza);
+  margin-bottom: 1.75rem;
+}
+
+.hero-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .85rem;
+}
+/* Botão na navbar para ir ao site Duo Studio */
+.btn-ir-duo {
+  white-space: nowrap;
+  display: inline-block;
+  padding: .48rem 1.2rem;
+  border-radius: 999px;
+  background-color: var(--vermelho-anat);
+  border: 1.5px solid var(--vermelho-anat);
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: .9rem;
+  text-decoration: none;
+  transition: background-color .2s, color .2s, border-color .2s, transform .2s;
+}
+
+.btn-ir-duo:hover {
+  background-color: #FFFFFF;
+  border-color: #FFFFFF;
+  color: var(--azul-escuro);
+  transform: translateY(-2px);
+}
+
+.btn-principal,
+.btn-contorno {
+  display: inline-block;
+  padding: .75rem 1.65rem;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform .2s, background-color .2s, color .2s;
+}
+
+.btn-principal {
+  background-color: var(--vermelho-anat);
+  color: #FFFFFF;
+}
+
+.btn-principal:hover {
+  background-color: var(--azul-escuro);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.btn-contorno {
+  border: 2px solid var(--azul-escuro);
+  color: var(--azul-escuro);
+}
+
+.btn-contorno:hover {
+  background-color: var(--azul-escuro);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.hero-card-imagem {
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 16px 36px rgba(15, 23, 42, .12);
+}
+
+.hero-card-imagem img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-legenda {
+  padding: 1rem 1.35rem;
+}
+
+.hero-legenda p {
+  margin: 0;
+  font-size: .88rem;
+  font-weight: 600;
+  color: var(--cinza);
+}
+
+/* ===== Seção de Sistemas ===== */
+.cabecalho-secao {
+  max-width: 680px;
+  margin-bottom: 2.5rem;
+}
+
+.cabecalho-secao h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--azul-escuro);
+  margin-bottom: .5rem;
+}
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .6rem;
+}
+
+.btn-filtro {
+  padding: .45rem 1.15rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--azul-escuro);
+  background-color: #FFFFFF;
+  color: var(--azul-escuro);
+  font-weight: 600;
+  font-size: .9rem;
+  cursor: pointer;
+  transition: background-color .2s, color .2s;
+}
+
+.btn-filtro:hover,
+.btn-filtro.active {
+  background-color: var(--azul-escuro);
+  color: #FFFFFF;
+}
+
+.grade-sistemas {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+}
+
+.card-sistema {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, .06);
+  transition: transform .25s;
+}
+
+.card-sistema:hover {
+  transform: translateY(-4px);
+}
+
+.sistema-imagem-box {
+  aspect-ratio: 16 / 10;
+  background-color: var(--azul-escuro);
+  overflow: hidden;
+}
+
+.sistema-imagem-box.fundo-claro {
+  background-color: var(--bege-osso);
+  padding: .75rem;
+}
+
+.sistema-imagem-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sistema-imagem-box .img-diagrama {
+  object-fit: contain;
+}
+
+.sistema-corpo {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: .65rem;
+  flex: 1;
+}
+
+.sistema-tag {
+  align-self: flex-start;
+  background-color: #FEE2E2;
+  color: var(--vermelho-anat);
+  padding: .2rem .85rem;
+  border-radius: 999px;
+  font-size: 1.05rem;
+}
+
+.card-sistema h3 {
+  font-size: 1.75rem;
+  color: var(--azul-escuro);
+  margin: 0;
+}
+
+.card-sistema p {
+  font-size: .94rem;
+  color: var(--cinza);
+  margin: 0;
+}
+
+.sistema-lista {
+  margin: .35rem 0 0;
+  padding-left: 1.1rem;
+  font-size: .88rem;
+  color: var(--texto);
+}
+
+/* ===== Seção de Vídeos ===== */
+.secao-videos {
+  background-color: var(--azul-escuro);
+  padding-block: 4.5rem;
+}
+
+.text-claro-sub {
+  color: #FDA4AF;
+}
+
+.grade-videos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+}
+
+.card-video {
+  background-color: #1E293B;
+  border: 1px solid #334155;
+  border-radius: 18px;
+  overflow: hidden;
+  color: #F8FAFC;
+}
+
+.card-video video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  background-color: #000000;
+}
+
+.video-info {
+  padding: 1.25rem;
+}
+
+.video-info h3 {
+  font-size: 1.6rem;
+  color: #FDA4AF;
+  margin-bottom: .4rem;
+}
+
+.video-info p {
+  margin: 0;
+  font-size: .9rem;
+  color: #CBD5E1;
+}
+
+/* ===== Curiosidades e Quiz ===== */
+.box-curiosidades,
+.box-quiz {
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 20px;
+  padding: 2rem;
+}
+
+.box-curiosidades h2,
+.box-quiz h2 {
+  font-size: 2.1rem;
+  color: var(--azul-escuro);
+  margin-bottom: 1rem;
+}
+
+.lista-fatos {
+  padding-left: 1.15rem;
+  display: grid;
+  gap: .75rem;
+  margin-bottom: 1.5rem;
+  font-size: .94rem;
+}
+
+.img-curiosidade {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.pergunta-item {
+  margin-bottom: 1.25rem;
+}
+
+.pergunta-item p {
+  margin-bottom: .5rem;
+  font-size: .95rem;
+}
+
+.opcoes-quiz {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.btn-quiz {
+  padding: .45rem 1rem;
+  border-radius: 999px;
+  border: 1.5px solid #94A3B8;
+  background-color: var(--creme);
+  color: var(--texto);
+  font-weight: 500;
+  font-size: .88rem;
+  cursor: pointer;
+}
+
+.btn-quiz.certo {
+  background-color: #16A34A;
+  border-color: #16A34A;
+  color: #FFFFFF;
+}
+
+.btn-quiz.errado {
+  background-color: #DC2626;
+  border-color: #DC2626;
+  color: #FFFFFF;
+}
+
+.resultado-quiz {
+  margin: 1rem 0 0;
+  font-weight: 600;
+  color: var(--azul-medico);
+}
+
+/* ===== Rodapé ===== */
+.rodape-anatomia {
+  background-color: var(--azul-escuro);
+  color: #CBD5E1;
+  padding-block: 1.75rem;
+  font-size: .9rem;
+}
+
+.rodape-marca {
+  color: #FFFFFF;
+  font-size: 1.6rem;
+}
+
+/* ===== Responsividade ===== */
+@media (min-width: 768px) {
+  .grade-sistemas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grade-videos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .hero-grid {
+    grid-template-columns: 1.1fr .9fr;
+    gap: 3.5rem;
+  }
+
+  .grade-sistemas,
+  .grade-videos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

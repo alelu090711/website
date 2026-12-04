@@ -23,6 +23,7 @@
   </head>
   <body>
     <!-- Barra de navegação fixa -->
+    <!-- Barra de navegação fixa -->
     <nav class="navbar navbar-expand-lg navbar-site sticky-top">
       <div class="container">
         <a class="navbar-brand" href="menu.html">Duo Studio</a>
@@ -72,15 +73,28 @@
                 <a class="nav-link" href="agendamento.html">Agendamento</a>
               </li>
             </ul>
-            <a href="agendamento.html" class="btn-agendar btn-agendar-mobile">
-              Agende seu momento
-            </a>
+
+            <!-- Botões para celular -->
+            <div class="d-grid gap-2 d-lg-none mt-3">
+              <a href="agendamento.html" class="btn-agendar text-center">
+                Agende seu momento
+              </a>
+              <a href="temaobr.html" class="btn-trocar-site text-center">
+                Site Anatomia Humana →
+              </a>
+            </div>
           </div>
         </div>
 
-        <a href="agendamento.html" class="btn-agendar btn-agendar-pc">
-          Agende seu momento
-        </a>
+        <!-- Botões para computador -->
+        <div class="nav-botoes-pc">
+          <a href="temaobr.html" class="btn-trocar-site">
+            Anatomia Humana →
+          </a>
+          <a href="agendamento.html" class="btn-agendar">
+            Agende seu momento
+          </a>
+        </div>
       </div>
     </nav>
 

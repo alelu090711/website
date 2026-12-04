@@ -115,6 +115,39 @@ h3, .subtitulo, .subtitulo-script, .hero-etiqueta, .destaque-tag, .rosa-etiqueta
 }
 
 /* Botões */
+  /* Botão na navbar para ir ao site de Anatomia */
+.btn-trocar-site {
+  white-space: nowrap;
+  display: inline-block;
+  padding: .5rem 1.15rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--cafe);
+  background-color: rgba(250, 247, 242, .85);
+  color: var(--cafe);
+  font-weight: 600;
+  font-size: .9rem;
+  text-decoration: none;
+  transition: background-color .25s, color .25s, transform .25s;
+}
+
+.btn-trocar-site:hover {
+  background-color: var(--cafe);
+  color: var(--offwhite);
+  transform: translateY(-2px);
+}
+
+.nav-botoes-pc {
+  display: none;
+}
+
+@media (min-width: 992px) {
+  .nav-botoes-pc {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    margin-left: 1.25rem;
+  }
+}
 .btn-agendar {
   white-space: nowrap;
   flex-shrink: 0;
